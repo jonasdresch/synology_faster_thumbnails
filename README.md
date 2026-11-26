@@ -35,8 +35,8 @@ Synology generates multiple thumbnail sizes for each image, and the default sett
 3. **Restart Synology's thumbnail services**:
 
    ```sh
-   synoservicecfg --restart pkgctl-SynoFinder
-   synoservicecfg --restart synomkthumbd
+   sudo systemctl restart synoindexd
+   sudo systemctl restart synomkthumbd
    ```
 
 After the restart, Synology will regenerate thumbnails using the optimized settings, significantly reducing CPU load and overall processing time.
